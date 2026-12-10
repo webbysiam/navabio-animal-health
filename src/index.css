@@ -1254,6 +1254,24 @@ textarea {
   .catalog-layout {
     grid-template-columns: 1fr;
   }
+
+  .filter-sidebar {
+    position: static;
+    top: auto;
+  }
+
+  .filter-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+
+  .filter-list-btn {
+    width: auto;
+    gap: 0.45rem;
+    border: 1px solid var(--border-light);
+    background: var(--bg-gray-50);
+  }
 }
 
 .filter-sidebar {
