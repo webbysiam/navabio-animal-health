@@ -355,24 +355,27 @@ textarea {
 }
 
 .site-header.transparent .social-icon-link {
-  color: rgba(255, 255, 255, 0.9);
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  background: rgba(10, 138, 63, 0.28);
+  border: 1px solid rgba(134, 239, 172, 0.45);
 }
 
 .site-header.transparent .social-icon-link:hover {
-  background: rgba(255, 255, 255, 0.16);
+  background: var(--brand-green);
+  border-color: var(--brand-green);
   color: #ffffff;
 }
 
 .site-header.solid .social-icon-link {
-  color: var(--ink-600);
-  border: 1px solid var(--border-light);
+  color: var(--brand-green);
+  background: var(--brand-green-soft);
+  border: 1px solid rgba(10, 138, 63, 0.22);
 }
 
 .site-header.solid .social-icon-link:hover {
-  background: var(--brand-green-soft);
-  border-color: rgba(10, 138, 63, 0.25);
-  color: var(--brand-green);
+  background: var(--brand-green);
+  border-color: var(--brand-green);
+  color: #ffffff;
 }
 
 .lang-pill {
