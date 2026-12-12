@@ -133,6 +133,37 @@ export function MailIcon() {
   )
 }
 
+export function FacebookIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path
+        d="M15 3H12C9.8 3 8 4.8 8 7V10H5V14H8V21H12V14H15.2L16 10H12V7.2C12 6.5 12.5 6 13.2 6H15V3Z"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinejoin="round"
+      />
+    </svg>
+  )
+}
+
+export function LinkedInIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" strokeWidth="1.8" />
+      <path d="M8 10.5V16.5M8 7.5V7.6M12 16.5V10.5M12 12.5C12 11.2 13.1 10.5 14.3 10.5C15.6 10.5 16.5 11.3 16.5 12.8V16.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
+export function YouTubeIcon() {
+  return (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="2.5" y="5.5" width="19" height="13" rx="4" stroke="currentColor" strokeWidth="1.8" />
+      <path d="M10 9.5L15 12L10 14.5V9.5Z" fill="currentColor" />
+    </svg>
+  )
+}
+
 export function FeatureIcon({ index }: { index: string }) {
   if (index === '01' || index === '04') {
     return (

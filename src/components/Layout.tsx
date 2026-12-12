@@ -4,11 +4,14 @@ import { COMPANY_INFO } from '../data/company'
 import {
   ChevronDownIcon,
   CloseIcon,
+  FacebookIcon,
+  LinkedInIcon,
   MailIcon,
   MapPinIcon,
   MenuIcon,
   NavaBioMark,
   PhoneIcon,
+  YouTubeIcon,
 } from './Icons'
 
 const CURRENT_YEAR = new Date().getFullYear()
@@ -113,6 +116,36 @@ export function Layout() {
           </nav>
 
           <div className="nav-right">
+            <div className="header-socials" aria-label="Social media links">
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-icon-link"
+                aria-label="NavaBio on Facebook"
+              >
+                <FacebookIcon />
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-icon-link"
+                aria-label="NavaBio on LinkedIn"
+              >
+                <LinkedInIcon />
+              </a>
+              <a
+                href="https://youtube.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="social-icon-link"
+                aria-label="NavaBio on YouTube"
+              >
+                <YouTubeIcon />
+              </a>
+            </div>
+
             <Link to="/contact" className="btn-pill-cta">
               Get in Touch
             </Link>

@@ -338,6 +338,43 @@ textarea {
   gap: 0.75rem;
 }
 
+.header-socials {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.social-icon-link {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-header.transparent .social-icon-link {
+  color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.site-header.transparent .social-icon-link:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.site-header.solid .social-icon-link {
+  color: var(--ink-600);
+  border: 1px solid var(--border-light);
+}
+
+.site-header.solid .social-icon-link:hover {
+  background: var(--brand-green-soft);
+  border-color: rgba(10, 138, 63, 0.25);
+  color: var(--brand-green);
+}
+
 .lang-pill {
   display: inline-flex;
   align-items: center;
